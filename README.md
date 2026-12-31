@@ -1,22 +1,22 @@
-# Student Management App (Module 3)
+# Student Management App
 
-Built with **React + Vite** for **Codomax Digital Solutions — Full Stack Web Development Internship (Week 3)**.
+Week 3 project for the Codomax Digital Solutions Full Stack Web Development internship. Built with React and Vite.
 
-## Features
-- Single-page student form with **Name**, **Email**, and **Class** fields
-- Validation for required fields, valid email format, and duplicate emails
-- Instant display in the **Student Directory** table upon submission
-- Real-time **Search by Name** filter
-- Remove student records
-- Automatic browser persistence using `localStorage`
+## What it does
+- Add students with name, email, and class
+- Checks for empty fields, email format, and duplicate emails
+- Lists students in a table right after adding
+- Filters students by name as you type
+- Deletes individual records
+- Persists data in browser `localStorage`
 
-## How to Run Locally
+## Run locally
 ```bash
 npm install
 npm run dev
 ```
 
-## Production Build
+## Build
 ```bash
 npm run build
 ```
